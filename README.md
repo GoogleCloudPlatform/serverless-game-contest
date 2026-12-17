@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # Serverless Game Contest
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> For current guidance on serverless applications on Google Cloud, see the [Cloud Run documentation](https://docs.cloud.google.com/run/docs) and the [App Engine documentation](https://docs.cloud.google.com/appengine/docs).
 
 **This is not an officially supported Google product**
 
